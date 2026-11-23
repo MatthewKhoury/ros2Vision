@@ -13,7 +13,8 @@ class ImagePublisher(Node):
         self.publisher_ = self.create_publisher(Image, 'video_frames', 10)#publish images on videoframes queue of 10
         timer_period = 0.1
         self.timer = self.create_timer(timer_period, self.timer_callback)#callback
-        self.cap = cv2.VideoCapture(0)#open default camera 
+        self.cap = cv2.VideoCapture('http://10.0.0.35:4747/video')#phone cam
+	#self.cap = cv2.VideoCapture(0) 
         self.br = CvBridge()#converter from opencv to ros images
 
     def timer_callback(self):
