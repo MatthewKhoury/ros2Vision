@@ -21,21 +21,21 @@ class Move(Node):
 
 
         if msg.xindex > 0.55:#index finger =right side
-            self.get_logger().info('right')
-            angle = -0.1#negative angular z turns right
+            self.get_logger().info('right', throttle_duration_sec=1.0)
+            angle = -1.0#negative angular z turns right
         elif msg.xindex < 0.45:#index finger =left side
-            self.get_logger().info('left')
-            angle = 0.1#positive angular z turns left
+            self.get_logger().info('left', throttle_duration_sec=1.0)
+            angle = 1.0#positive angular z turns left
 
 
         else:#index finger is in the middle
             angle = 0.0#don't turn
 
         if msg.xindex > msg.xpinky:#index tip is to the right of the pinky tip
-            self.get_logger().info('come')
-            linear = 0.5
+            self.get_logger().info('come', throttle_duration_sec=1.0)
+            linear = 3.0
         else:
-            self.get_logger().info('stay')
+            self.get_logger().info('stay', throttle_duration_sec=1.0)
             linear = 0.0
 
         twist = Twist()
