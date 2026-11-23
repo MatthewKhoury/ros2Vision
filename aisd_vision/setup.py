@@ -15,8 +15,8 @@ setup(
     zip_safe=True,
     maintainer='aisd',
     maintainer_email='khou0117@algonquinlive.com',
-    description='TODO: Package description',
-    license='TODO: License declaration',
+    description='Publishes camera frames and detects hand position with MediaPipe',
+    license='no license',
     extras_require={
         'test': [
             'pytest',
@@ -24,6 +24,10 @@ setup(
     },
     entry_points={
         'console_scripts': [
+	            'image_publisher = aisd_vision.image_publisher:main',
+            'hands = aisd_vision.hands:main',
+
         ],
     },
 )
+
