@@ -3,9 +3,11 @@
 <package format="3">
   <name>aisd_motion</name>
   <version>0.0.0</version>
-  <description>TODO: Package description</description>
-  <maintainer email="khou0117@algonquinlive.com">aisd</maintainer>
-  <license>TODO: License declaration</license>
+  <description>Turns hand positions into velocity commands on cmd_vel</description>
+  <maintainer email="khou0117@algonquinlive.com">Matthew</maintainer>
+  <license>no license</license>
+
+  <depend>aisd_msgs</depend>
 
   <test_depend>ament_copyright</test_depend>
   <test_depend>ament_flake8</test_depend>

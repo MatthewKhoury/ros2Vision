@@ -15,8 +15,8 @@ setup(
     zip_safe=True,
     maintainer='aisd',
     maintainer_email='khou0117@algonquinlive.com',
-    description='TODO: Package description',
-    license='TODO: License declaration',
+    description='Turns hand positions into velocity commands on cmd_vel',
+    license='no license',
     extras_require={
         'test': [
             'pytest',
@@ -24,6 +24,7 @@ setup(
     },
     entry_points={
         'console_scripts': [
+            'move = aisd_motion.move:main',
         ],
     },
 )
