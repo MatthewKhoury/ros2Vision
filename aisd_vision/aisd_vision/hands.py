@@ -9,7 +9,6 @@ from aisd_msgs.msg import Hand
 
 
 class Hands(Node):
-
     def __init__(self):
         super().__init__('hands')
         self.subscription = self.create_subscription(Image, 'video_frames', self.listener_callback, 10)#subscribe to camera frames from image_publisher
@@ -46,7 +45,5 @@ def main(args=None):
     rclpy.spin(hands)
     hands.destroy_node()
     rclpy.shutdown()
-
-
 if __name__ == '__main__':
     main()

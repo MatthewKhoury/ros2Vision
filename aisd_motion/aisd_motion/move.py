@@ -20,14 +20,12 @@ class Move(Node):
 
 
 
-        if msg.xindex > 0.55:#index finger =right side
+        if msg.xindex > 0.65:#index finger =right side
             self.get_logger().info('right', throttle_duration_sec=1.0)
-            angle = -1.0#negative angular z turns right
-        elif msg.xindex < 0.45:#index finger =left side
+            angle = -1.0#turn rigt
+        elif msg.xindex < 0.35:#index finger =left side
             self.get_logger().info('left', throttle_duration_sec=1.0)
-            angle = 1.0#positive angular z turns left
-
-
+            angle = 1.0#turn left
         else:#index finger is in the middle
             angle = 0.0#don't turn
 
