@@ -15,8 +15,8 @@ setup(
     zip_safe=True,
     maintainer='aisd',
     maintainer_email='khou0117@algonquinlive.com',
-    description='TODO: Package description',
-    license='TODO: License declaration',
+    description='Speaks text out loud using google text to service when the speak service is called',
+    license='no license',
     extras_require={
         'test': [
             'pytest',
@@ -24,6 +24,8 @@ setup(
     },
     entry_points={
         'console_scripts': [
+            'speak = aisd_speaking.speak:main',
         ],
     },
+
 )
